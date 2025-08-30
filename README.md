@@ -1,6 +1,6 @@
-# coba_ovo_ui
+# OvoBeranda
 
-A new Flutter project.
+A new Flutter project (coba tampilan beranda Ovo).
 
 ## Getting Started
 
